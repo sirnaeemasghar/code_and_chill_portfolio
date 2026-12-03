@@ -1,6 +1,6 @@
 # Portfolio Website Recreation
 
-> **Live Preview:** **[https://sirnaeemasghar.github.io/code_and_chill_poertfolio/](https://sirnaeemasghar.github.io/code_and_chill_poertfolio/)**
+> **Live Preview:** **[https://sirnaeemasghar.github.io/code_and_chill_portfolio/](https://sirnaeemasghar.github.io/code_and_chill_portfolio/)**
 
 ---
 
