@@ -6,17 +6,11 @@
 
 ## Credits & Disclaimer
 
-**This is not my original project.**
+This is an unofficial, independently developed frontend recreation created for learning and demonstration. I wrote the recreation code using the publicly accessible website as a visual reference. I do not claim ownership of the original design, branding, or third-party materials.
 
-I discovered this portfolio design on **[Code and Chill (https://codeandchill.store/)](https://codeandchill.store/)** and on their Instagram, and I recreated it by hand using their live template preview as visual inspiration to match it with 100% accuracy.
+The original design inspiration is credited to [Code and Chill](https://codeandchill.store/). This project is not affiliated with, endorsed by, or an official release of Code and Chill. For the official template, visit the original creator's website.
 
-- **Original Idea & Design:** [https://codeandchill.store/](https://codeandchill.store/)
-- **Copyright Notice:** I make **no claim of ownership** over the original concept, layout, or design. While all of the code in this repository was written by me as a recreation exercise, the original idea and design belong entirely to the creator at **[codeandchill.store](https://codeandchill.store/)**.
-- **Support the Original Creator:** If you would like to purchase the official template or support the original creator, please visit **[https://codeandchill.store/](https://codeandchill.store/)**.
-
-If you like this recreation, feel free to explore or download the source code and **hit the Star button** on this repository!
-
----
+Any rights in third-party materials remain with their respective owners. Public access to this repository does not grant permission to reuse third-party materials. Please ensure you have the necessary permissions before reuse or redistribution.
 
 ## Tech Stack
 
