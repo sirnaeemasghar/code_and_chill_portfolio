@@ -156,22 +156,9 @@ export function Hero({ replayKey = 0 }: HeroProps) {
           const tx = offsetX + c * step;
           const ty = offsetY + r * step;
 
-          // High-detail cool silver / slate-blue / crisp white mosaic palette
-          const tint = (r * 13 + c * 7) % 6;
-          let cr = Math.round(135 + lum * 120);
-          let cg = Math.round(142 + lum * 113);
-          let cb = Math.round(158 + lum * 97);
-          if (tint === 1) {
-            cb = Math.min(255, cb + 22);
-          } else if (tint === 2) {
-            cr = Math.max(70, cr - 20);
-            cg = Math.max(75, cg - 14);
-          } else if (tint === 4) {
-            cr = Math.min(255, cr + 10);
-            cg = Math.min(255, cg + 10);
-          }
-
-          const size = Math.max(1.8 * scale, Math.min(maxSize, (0.5 + lum * 0.55) * maxSize));
+          // Lift shadows so dark clothing stays visible between the particles.
+          const channel = (value: number) => Math.min(255, Math.round(36 + 1.15 * value));
+          const size = maxSize * (0.82 + 0.18 * lum);
           const spawnX = Math.random() * width;
           const spawnY = Math.random() * height;
 
@@ -192,8 +179,8 @@ export function Hero({ replayKey = 0 }: HeroProps) {
             scatterX: Math.cos(angle) * dist,
             scatterY: Math.sin(angle) * dist,
             size,
-            color: `rgb(${cr},${cg},${cb})`,
-            alpha: Math.min(0.95, Math.max(0.2, lum * 0.96)),
+            color: `rgb(${channel(R)},${channel(G)},${channel(B)})`,
+            alpha: A / 255,
           });
         }
       }
