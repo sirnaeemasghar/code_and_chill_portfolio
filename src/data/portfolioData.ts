@@ -1,7 +1,7 @@
-import habitflowImg from '../assets/habitflow.jpg';
-import expenseImg from '../assets/expense.jpg';
-import mindpixelImg from '../assets/mindpixel.jpg';
-import ecommerceImg from '../assets/ecommerce.jpg';
+import theCursorImg from '../assets/the_cursor.png';
+import naeemStreamImg from '../assets/naeem_stream.png';
+import bootharborImg from '../assets/bootharbor.png';
+import naeemDownloaderImg from '../assets/naeem_downloader.png';
 
 export interface NavItem {
   label: string;
@@ -19,19 +19,27 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const ABOUT_TEXT =
-  "Hey, I'm Hasibul. A React Native developer with 4 apps published on Google Play. I ship production cross-platform mobile apps end to end — UI and animation, authentication, in-app purchases, push notifications, and Play Store release — on React Native, Expo, Firebase and Supabase. Before that I spent a year and a half in QA automation, building Playwright suites and CI/CD pipelines that cut test flakiness by over 95% — so the things I build now ship stable.";
+  "Hey, I'm Naeem — an MBBS student at Army Medical College, Rawalpindi, and a self-driven builder exploring AI, coding, and cybersecurity. When I'm not studying medicine, I ship software across platforms: native macOS apps in Swift like BootHarbor, The Cursor, and Finder Address Bar; on-device Android tools in Kotlin with Jetpack Compose, yt-dlp, and FFmpeg; Python automation like Naeem Downloader; and interactive study portals. Always learning, building, and figuring things out.";
 
 export const ABOUT_HIGHLIGHTS = new Set([
-  'Hasibul.',
-  '4',
-  'apps',
-  'React',
-  'Native,',
-  'Expo,',
-  'Firebase',
-  'Supabase.',
-  'Playwright',
-  'CI/CD',
+  'Naeem',
+  'MBBS',
+  'Army',
+  'Medical',
+  'College,',
+  'Rawalpindi,',
+  'AI,',
+  'coding,',
+  'cybersecurity.',
+  'Swift',
+  'BootHarbor,',
+  'Kotlin',
+  'Jetpack',
+  'Compose,',
+  'Python',
+  'interactive',
+  'study',
+  'portals.',
 ]);
 
 export interface StackRow {
@@ -45,45 +53,45 @@ export const STACK_ROWS: StackRow[] = [
     duration: '54s',
     direction: 'normal',
     items: [
-      'Tailwind CSS',
-      'React Native',
-      'Expo',
-      'React.js',
+      'Swift',
+      'macOS',
+      'iOS',
+      'Kotlin',
+      'Jetpack Compose',
+      'Android',
+      'Python',
       'TypeScript',
       'JavaScript',
-      'Expo Router',
-      'React Navigation',
-      'Reanimated',
-      'Gesture Handler',
+      'HTML & CSS',
     ],
   },
   {
     duration: '46s',
     direction: 'reverse',
     items: [
-      'PostgreSQL',
-      'Node.js',
-      'Express.js',
-      'Python',
-      'Django',
-      'REST APIs',
-      'Firebase',
-      'Firestore',
-      'Supabase',
+      'React.js',
+      'Vite',
+      'Tailwind CSS',
+      'GSAP',
+      'AI & LLMs',
+      'Cybersecurity',
+      'yt-dlp',
+      'FFmpeg',
+      'Google Colab',
     ],
   },
   {
     duration: '60s',
     direction: 'normal',
     items: [
-      'EAS Build',
-      'Play Console',
-      'Google Sign-In / OAuth',
-      'Push Notifications',
-      'RevenueCat',
-      'react-native-iap',
-      'AsyncStorage',
-      'expo-local-authentication',
+      'BootHarbor',
+      'The Cursor',
+      'Finder Address Bar',
+      'Naeem Stream',
+      'Naeem Downloader',
+      'Interactive Study Portal',
+      'Contribution Art',
+      'UI Engineering',
     ],
   },
   {
@@ -92,12 +100,12 @@ export const STACK_ROWS: StackRow[] = [
     items: [
       'Git',
       'GitHub',
-      'Docker',
-      'Postman',
-      'VS Code',
-      'Playwright',
-      'GitHub Actions',
-      'CI/CD',
+      'GitHub Pages',
+      'Google Drive API',
+      'Encrypted Wi-Fi',
+      'Automation',
+      'Medical EdTech',
+      'Problem Solving',
     ],
   },
 ];
@@ -212,51 +220,51 @@ export interface ProjectItem {
 export const PROJECTS: ProjectItem[] = [
   {
     num: '01',
-    titleBefore: 'HABIT ',
-    titleAccent: 'flow',
-    titleAfter: ' TRACKER APP',
+    titleBefore: 'THE ',
+    titleAccent: 'cursor',
+    titleAfter: ' FOR MAC & IPHONE',
     description:
-      'A production React Native & Expo habit-tracking app published on Google Play. Features smooth Reanimated gestures, offline-first AsyncStorage sync with Firebase Firestore, push reminders, and Google Sign-In.',
-    image: habitflowImg,
-    primaryLabel: 'Google Play',
-    primaryUrl: 'https://play.google.com/store/apps/details?id=com.hasib.habitflow',
-    githubUrl: 'https://github.com/hasib41/Habit-Tracker',
+      'Experimental native Swift apps that let you control your unlocked iPhone directly from your Mac trackpad and keyboard, with optional encrypted Wi-Fi screen viewing.',
+    image: theCursorImg,
+    primaryLabel: 'View Project',
+    primaryUrl: 'https://github.com/sirnaeemasghar/the-cursor',
+    githubUrl: 'https://github.com/sirnaeemasghar/the-cursor',
   },
   {
     num: '02',
-    titleBefore: 'BUDGET ',
-    titleAccent: 'flow',
-    titleAfter: ' EXPENSE TRACKER',
+    titleBefore: 'NAEEM ',
+    titleAccent: 'stream',
+    titleAfter: ' FOR ANDROID',
     description:
-      'Personal finance mobile app built with React Native, Expo, and Firebase. Includes real-time multi-category expense tracking, monthly budget analytics, recurring bills, and Play Store release via EAS Build.',
-    image: expenseImg,
-    primaryLabel: 'Google Play',
-    primaryUrl: 'https://play.google.com/store/apps/details?id=com.hasib.budgetflow',
-    githubUrl: 'https://github.com/hasib41/Expense-Tracker-App',
+      'High-performance, on-device video and audio downloader for Android (YouTube, Reels, TikTok, Facebook, X, Reddit) built with Kotlin, Jetpack Compose, yt-dlp, and FFmpeg.',
+    image: naeemStreamImg,
+    primaryLabel: 'View Project',
+    primaryUrl: 'https://github.com/sirnaeemasghar/Naeem-Stream',
+    githubUrl: 'https://github.com/sirnaeemasghar/Naeem-Stream',
   },
   {
     num: '03',
-    titleBefore: 'MIND ',
-    titleAccent: 'pixel',
-    titleAfter: ' INNOVATION STUDIO',
+    titleBefore: 'BOOT ',
+    titleAccent: 'harbor',
+    titleAfter: ' FOR MACOS',
     description:
-      'Full-stack marketing and lead-generation platform built with React, TypeScript, Vite, Node.js/Express, and Supabase. Designed with crisp editorial motion, responsive layouts, and fast conversion flows.',
-    image: mindpixelImg,
-    primaryLabel: 'Live Demo',
-    primaryUrl: 'https://mindpixelbd.com/',
-    githubUrl: 'https://github.com/hasib41/mind-Pixel',
+      'A native macOS utility built in Swift that creates bootable USB drives from Windows or supported Linux ISO images with a clean, reliable workflow.',
+    image: bootharborImg,
+    primaryLabel: 'View Project',
+    primaryUrl: 'https://github.com/sirnaeemasghar/BootHarbor',
+    githubUrl: 'https://github.com/sirnaeemasghar/BootHarbor',
   },
   {
     num: '04',
-    titleBefore: 'KESSLER E-COMMERCE ',
-    titleAccent: '',
-    titleAfter: 'STOREFRONT',
+    titleBefore: 'NAEEM ',
+    titleAccent: 'downloader',
+    titleAfter: ' DESKTOP',
     description:
-      'An 8-screen luxury e-commerce storefront crafted in vanilla HTML, CSS, and JavaScript. Features editorial lookbooks, interactive cart drawer, product filtering, and zero-dependency micro-interactions.',
-    image: ecommerceImg,
-    primaryLabel: 'Live Demo',
-    primaryUrl: 'https://kessler-storefront.vercel.app/',
-    githubUrl: 'https://github.com/hasib41/kessler-storefront',
+      'Cross-platform desktop downloader built in Python that runs download jobs on Google Colab and saves files directly to Google Drive.',
+    image: naeemDownloaderImg,
+    primaryLabel: 'View Project',
+    primaryUrl: 'https://github.com/sirnaeemasghar/naeem_downloader',
+    githubUrl: 'https://github.com/sirnaeemasghar/naeem_downloader',
   },
 ];
 
@@ -280,7 +288,7 @@ export const SHELF_COMPONENTS: ShelfComponentItem[] = [
     meta: '8.7 KB · 1 dep · navigation',
     poster: `${import.meta.env.BASE_URL}reels/meniscus.jpg`,
     video: `${import.meta.env.BASE_URL}reels/meniscus.mp4`,
-    url: 'https://store.hasib.site/components/meniscus',
+    url: 'https://github.com/sirnaeemasghar',
   },
   {
     slug: 'lucid',
@@ -290,7 +298,7 @@ export const SHELF_COMPONENTS: ShelfComponentItem[] = [
     meta: '8 KB · 0 deps · navigation',
     poster: `${import.meta.env.BASE_URL}reels/lucid.jpg`,
     video: `${import.meta.env.BASE_URL}reels/lucid.mp4`,
-    url: 'https://store.hasib.site/components/lucid',
+    url: 'https://github.com/sirnaeemasghar',
   },
   {
     slug: 'sigil',
@@ -300,7 +308,7 @@ export const SHELF_COMPONENTS: ShelfComponentItem[] = [
     meta: '12.2 KB · 0 deps · form',
     poster: `${import.meta.env.BASE_URL}reels/sigil.jpg`,
     video: `${import.meta.env.BASE_URL}reels/sigil.mp4`,
-    url: 'https://store.hasib.site/components/sigil',
+    url: 'https://github.com/sirnaeemasghar',
   },
   {
     slug: 'quarto',
@@ -310,7 +318,7 @@ export const SHELF_COMPONENTS: ShelfComponentItem[] = [
     meta: '16.1 KB · 0 deps · form',
     poster: `${import.meta.env.BASE_URL}reels/quarto.jpg`,
     video: `${import.meta.env.BASE_URL}reels/quarto.mp4`,
-    url: 'https://store.hasib.site/components/quarto',
+    url: 'https://github.com/sirnaeemasghar',
   },
   {
     slug: 'parachute',
@@ -320,7 +328,7 @@ export const SHELF_COMPONENTS: ShelfComponentItem[] = [
     meta: '9.2 KB · 0 deps · animation',
     poster: `${import.meta.env.BASE_URL}reels/parachute.jpg`,
     video: `${import.meta.env.BASE_URL}reels/parachute.mp4`,
-    url: 'https://store.hasib.site/components/parachute',
+    url: 'https://github.com/sirnaeemasghar',
   },
   {
     slug: 'quench',
@@ -330,6 +338,6 @@ export const SHELF_COMPONENTS: ShelfComponentItem[] = [
     meta: '11.9 KB · 0 deps · form',
     poster: `${import.meta.env.BASE_URL}reels/quench.jpg`,
     video: `${import.meta.env.BASE_URL}reels/quench.mp4`,
-    url: 'https://store.hasib.site/components/quench',
+    url: 'https://github.com/sirnaeemasghar',
   },
 ];

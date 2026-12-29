@@ -137,16 +137,16 @@ export function ComponentsShelf() {
 
           <div className="bg-white/[0.05] p-[1.125rem] flex flex-col gap-3">
             <a
-              href="https://store.hasib.site"
+              href="https://github.com/sirnaeemasghar"
               target="_blank"
               rel="noopener noreferrer"
               className="group w-full inline-flex items-center justify-between px-4 py-2.5 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-xs font-semibold uppercase tracking-wider transition-colors duration-300"
             >
-              <span>Browse the shop</span>
+              <span>GitHub Profile</span>
               <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
             <a
-              href="https://wa.me/8801736978962?text=Hey%20Hasibul%2C%20I%20saw%20your%20components%20shelf"
+              href="https://wa.me/923176344293?text=Hey%20Naeem%2C%20I%20saw%20your%20components%20shelf"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-full border border-white/20 hover:border-[var(--accent)] text-xs font-semibold uppercase tracking-wider text-white hover:text-[var(--accent)] transition-colors duration-300"
@@ -251,7 +251,7 @@ export function ComponentsShelf() {
                   aria-current={isActive ? 'true' : undefined}
                   onClick={() => {
                     if (isActive) {
-                      window.open('https://store.hasib.site/', '_blank', 'noopener,noreferrer');
+                      window.open('https://github.com/sirnaeemasghar', '_blank', 'noopener,noreferrer');
                     } else {
                       goToCard(idx);
                     }
@@ -292,13 +292,13 @@ export function ComponentsShelf() {
                         14-day refund
                       </p>
                       <a
-                        href="https://store.hasib.site/"
+                        href="https://github.com/sirnaeemasghar"
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={(e) => e.stopPropagation()}
                         className="inline-flex items-center justify-between w-full px-4 py-3 rounded-full bg-[#050505] text-[#e8e4dc] text-xs font-semibold uppercase tracking-wider hover:bg-black transition-colors"
                       >
-                        <span>Browse all</span>
+                        <span>GitHub Profile</span>
                         <ArrowUpRight className="w-4 h-4" />
                       </a>
                     </div>

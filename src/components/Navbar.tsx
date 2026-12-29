@@ -51,9 +51,9 @@ export function Navbar() {
             href="#home"
             className="group relative inline-flex items-center font-black text-xl md:text-2xl tracking-widest uppercase text-white"
           >
-            <span>HASIBUL</span>
+            <span>NAEEM</span>
             <span className="hidden md:inline-block ml-2 transition-all duration-300 group-hover:translate-x-1 group-hover:text-[var(--accent)]">
-              HASAN
+              ASGHAR
             </span>
             <span className="pointer-events-none absolute -bottom-1 left-0 h-px w-full origin-left scale-x-0 bg-[var(--accent)] transition-transform duration-300 group-hover:scale-x-100" />
           </a>

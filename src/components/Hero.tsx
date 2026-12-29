@@ -22,16 +22,16 @@ interface MosaicTile {
   dustPhase?: number;
 }
 
-const SPLASH_LETTERS = ['H', 'A', 'S', 'I', 'B', 'U', 'L'];
+const SPLASH_LETTERS = ['N', 'A', 'E', 'E', 'M'];
 const MORPH_STEPS = [
-  'HASIBUL',
-  'PASIBUL',
-  'POSIBUL',
-  'PORIBUL',
-  'PORTBUL',
-  'PORTFUL',
+  'NAEEM',
+  'PAEEM',
+  'POEEM',
+  'POREM',
+  'PORTM',
+  'PORTFO',
   'PORTFOL',
-  'PORTFOI',
+  'PORTFOLI',
   'PORTFOLIO',
 ];
 
@@ -65,7 +65,7 @@ export function Hero({ replayKey = 0 }: HeroProps) {
     const timers: number[] = [];
     // 1. Bouncing ball -> letters drop
     timers.push(window.setTimeout(() => setPhase('letters'), 1300));
-    // 2. Letters -> morph HASIBUL to PORTFOLIO
+    // 2. Letters -> morph NAEEM to PORTFOLIO
     timers.push(window.setTimeout(() => setPhase('morph'), 2500));
 
     MORPH_STEPS.forEach((_, idx) => {
@@ -126,7 +126,10 @@ export function Hero({ replayKey = 0 }: HeroProps) {
       const offCtx = off.getContext('2d');
       if (!offCtx) return;
 
-      const step = width < 640 ? 3.5 : 4;
+      // Eight times the samples per unit area, with proportional tile sizes and gaps.
+      const scale = 1 / Math.sqrt(8);
+      const step = (width < 640 ? 3.5 : 4) * scale;
+      const maxSize = step - 0.6 * scale;
       const drawHeight = Math.min(height * 0.86, width * 1.08);
       const drawWidth = (portraitImg.naturalWidth / portraitImg.naturalHeight) * drawHeight;
       const offsetX = (width - drawWidth) / 2;
@@ -168,7 +171,7 @@ export function Hero({ replayKey = 0 }: HeroProps) {
             cg = Math.min(255, cg + 10);
           }
 
-          const size = Math.max(1.8, Math.min(step - 0.6, (0.5 + lum * 0.55) * (step - 0.6)));
+          const size = Math.max(1.8 * scale, Math.min(maxSize, (0.5 + lum * 0.55) * maxSize));
           const spawnX = Math.random() * width;
           const spawnY = Math.random() * height;
 
@@ -196,7 +199,7 @@ export function Hero({ replayKey = 0 }: HeroProps) {
       }
 
       // Sparse drifting pixel dust in outer field
-      const dustCount = width < 640 ? 28 : 55;
+      const dustCount = width < 640 ? 224 : 440;
       for (let d = 0; d < dustCount; d++) {
         const dx = Math.random() * width;
         const dy = Math.random() * height;
@@ -381,7 +384,7 @@ export function Hero({ replayKey = 0 }: HeroProps) {
         ref={canvasRef}
         role="img"
         data-state={canvasState}
-        aria-label="Portrait of Hasibul Hasan made of tiles from his projects"
+        aria-label="Portrait of Naeem Asghar rendered as interactive particles"
         className="absolute inset-0 w-full h-full pointer-events-none z-10"
       />
 
@@ -427,8 +430,8 @@ export function Hero({ replayKey = 0 }: HeroProps) {
             isSplit ? 'opacity-100' : 'opacity-0'
           }`}
         >
-          <span className="font-bold">React Native</span>{' '}
-          <span className="font-light italic text-gray-300">Developer</span>
+          <span className="font-bold">MBBS Student</span>{' '}
+          <span className="font-light italic text-gray-300">&amp; Developer</span>
         </p>
 
         {/* Contact CTAs */}

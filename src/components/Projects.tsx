@@ -82,9 +82,9 @@ export function Projects({ onOpenComingSoon }: ProjectsProps) {
 
         <div className="max-w-md flex flex-col items-start gap-6">
           <p className="text-sm md:text-base text-gray-400 leading-relaxed">
-            As a frontend developer using modern ideas, simplicity design and
-            universal visual identification tailored to dedicated and current
-            market.
+            As a software developer and full-stack programmer, I build clean,
+            reliable apps across iOS, Android, macOS, and the web — focused on
+            performance, simplicity, and real-world utility.
           </p>
           <button
             type="button"
@@ -157,15 +157,17 @@ export function Projects({ onOpenComingSoon }: ProjectsProps) {
                     <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
 
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 hover:border-[var(--accent)] hover:text-[var(--accent)] text-white text-xs md:text-sm font-semibold uppercase tracking-wider transition-colors duration-300"
-                  >
-                    <span>GitHub</span>
-                    <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </a>
+                  {project.githubUrl !== project.primaryUrl && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 hover:border-[var(--accent)] hover:text-[var(--accent)] text-white text-xs md:text-sm font-semibold uppercase tracking-wider transition-colors duration-300"
+                    >
+                      <span>GitHub</span>
+                      <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </a>
+                  )}
                 </div>
               </div>
             </article>

@@ -32,7 +32,7 @@ export function ContactFooter() {
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400" />
               </span>
               <span className="text-xs font-mono uppercase tracking-[0.2em] text-gray-200">
-                Available for work
+                Open to collaborate
               </span>
             </div>
 
@@ -41,13 +41,14 @@ export function ContactFooter() {
             </h2>
 
             <p className="text-base md:text-lg text-gray-300 max-w-lg leading-relaxed mb-10">
-              Open for freelance work, contract roles and collaborations — React
-              Native apps in particular. WhatsApp gets the fastest reply.
+              Always happy to connect about medicine, AI, cybersecurity, native
+              apps, or building something new together. WhatsApp gets the fastest
+              reply.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
               <a
-                href="https://wa.me/8801890897808"
+                href="https://wa.me/923176344293"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-magnetic="0.28"
@@ -58,7 +59,7 @@ export function ContactFooter() {
               </a>
 
               <a
-                href="mailto:hasibulhasan.official0@gmail.com"
+                href="mailto:contact.naeemasghar@gmail.com"
                 data-magnetic="0.28"
                 className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full border border-white/25 hover:border-[var(--accent)] hover:text-[var(--accent)] text-white text-xs md:text-sm font-semibold uppercase tracking-wider transition-[border-color,color,transform] duration-200 will-change-transform"
               >
@@ -74,10 +75,10 @@ export function ContactFooter() {
                 Email
               </p>
               <a
-                href="mailto:hasibulhasan.official0@gmail.com"
+                href="mailto:contact.naeemasghar@gmail.com"
                 className="hover-rule text-base md:text-xl font-medium text-white break-all pb-0.5"
               >
-                hasibulhasan.official0@gmail.com
+                contact.naeemasghar@gmail.com
               </a>
             </div>
 
@@ -86,10 +87,10 @@ export function ContactFooter() {
                 Phone
               </p>
               <a
-                href="tel:+8801890897808"
+                href="tel:+923176344293"
                 className="hover-rule text-base md:text-xl font-medium text-white pb-0.5"
               >
-                +880 1890897808
+                +92 317 6344293
               </a>
             </div>
 
@@ -98,7 +99,7 @@ export function ContactFooter() {
                 Based in
               </p>
               <p className="text-base md:text-xl font-medium text-white">
-                Gollamari, Khulna, Bangladesh
+                Army Medical College, Rawalpindi
               </p>
             </div>
 
@@ -107,37 +108,38 @@ export function ContactFooter() {
                 Elsewhere
               </p>
               <div className="flex items-center gap-3">
-                {/* Google Play */}
+                {/* Website */}
                 <a
-                  href="https://play.google.com/store/apps/developer?id=Hasib"
+                  href="https://naeemasghar.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Google Play"
+                  aria-label="Website"
                   data-magnetic="0.35"
                   className="w-11 h-11 rounded-full border border-white/15 bg-white/5 hover:border-[var(--accent)] hover:text-[var(--accent)] flex items-center justify-center text-white transition-colors duration-200 will-change-transform"
                 >
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+                  <svg className="w-4 h-4 fill-none stroke-current" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
                   </svg>
                 </a>
 
-                {/* LinkedIn */}
+                {/* X / Twitter */}
                 <a
-                  href="https://www.linkedin.com/in/hasibulhasan"
+                  href="https://x.com/sirnaeemasghar"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="LinkedIn"
+                  aria-label="X (Twitter)"
                   data-magnetic="0.35"
                   className="w-11 h-11 rounded-full border border-white/15 bg-white/5 hover:border-[var(--accent)] hover:text-[var(--accent)] flex items-center justify-center text-white transition-colors duration-200 will-change-transform"
                 >
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                   </svg>
                 </a>
 
                 {/* GitHub */}
                 <a
-                  href="https://github.com/hasib41"
+                  href="https://github.com/sirnaeemasghar"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
@@ -157,7 +159,7 @@ export function ContactFooter() {
       {/* Footer */}
       <footer className="relative z-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
-          <p>© 2026 Hasibul Hasan. All rights reserved.</p>
+          <p>© 2026 Naeem Asghar. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
             <a href="#home" className="hover:text-[var(--accent)] transition-colors">
               Home

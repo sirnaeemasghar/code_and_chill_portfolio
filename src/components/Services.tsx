@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function Services() {
   const sectionRef = useRef<HTMLElement | null>(null);
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   useEffect(() => {
     const section = sectionRef.current;
